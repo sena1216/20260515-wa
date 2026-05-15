@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Vueの実行</title>
+</head>
+<body>
+  <div id="app">
+    <h1>{{ item }}</h1>
+    <p>価格: {{ price }}円 * {{ quantity }} = {{ price * quantity }}円</p>
+
+    <p>税込価格: {{ (price * quantity) * 1.1}}円</p>
+    <p>割引価格：{{ (price * quantity) * 0.8 }}円</p>
+  </div>
+
+  <!-- Vue.js本体（CDN） -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <!-- 自作のJavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
